@@ -164,23 +164,8 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .news__item:last-child { border-bottom: 0; }
 .news__date { font-variant-numeric: tabular-nums; color: var(--faint); font-weight: 600; font-size: 14px; padding-top: 1px; }
 
-/* Research interests */
-.interests { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.interest {
-  padding: 18px 20px; border-radius: var(--radius);
-  background: var(--surface); border: 1px solid var(--border);
-}
-.interest--current { border-color: color-mix(in srgb, var(--accent) 40%, var(--border)); box-shadow: 0 0 0 3px var(--accent-soft); }
-.interest__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.interest h3 { margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
-.interest p { margin: 6px 0 12px; color: var(--muted); font-size: 14.5px; }
-.interest__flag {
-  font-size: 11.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
-  color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 6px; white-space: nowrap;
-}
-.interest__flag--past { color: var(--faint); background: color-mix(in srgb, var(--faint) 12%, transparent); }
-.interest .chip { font-size: 13px; padding: 4px 11px; }
-.interest:not(.interest--current) .chip { color: var(--muted); background: color-mix(in srgb, var(--faint) 12%, transparent); }
+/* Research interests reuse the .exp bullet list */
+.interests .exp__main { color: var(--text); }
 
 /* Publication filter */
 .filter {
@@ -317,7 +302,7 @@ body:has(.viewer[open]) { overflow: hidden; }
   .hero__photo { order: -1; width: 132px; }
   .hero__photo img { border-radius: 50%; aspect-ratio: 1; object-position: center 18%; }
   .hero__name { font-size: 34px; }
-  .interests, .two-col { grid-template-columns: 1fr; }
+  .two-col { grid-template-columns: 1fr; }
   .paper { display: flex; flex-direction: column; align-items: stretch; gap: 22px; padding: 26px 0; }
   .figure { width: min(94%, 420px); margin: 0 auto; }
   .exp li { flex-direction: column; gap: 0; }

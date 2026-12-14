@@ -13,15 +13,12 @@ links:
   - { name: GitHub, url: "https://github.com/DRSY" }
   - { name: CV, url: "/files/cv.pdf" }
 
-# Research interests: each group has a title, a short description and keyword tags.
+# Research interests: a plain bullet list, "title: desc".
 interests:
   - title: "World Models"
-    current: true
-    desc: "Training, post-training and evaluation of general and embodied world models."
-    tags: [General World Models, Embodied World Models, Training, Post-training, Evaluation]
+    desc: "training, post-training and evaluation of general and embodied world models (current focus)."
   - title: "Efficient Language Models"
-    desc: "Making language models smaller and faster at inference time."
-    tags: [Model Compression, Knowledge Distillation, Pruning, Inference Acceleration]
+    desc: "model compression, knowledge distillation, pruning and inference acceleration (Ph.D. work)."
 
 news:
   - { date: "2026.12", text: "<b>WBench-Long</b> is released: benchmarking interactive world models from minute to hour. [<a href=\"https://arxiv.org/abs/2612.05396\">arXiv</a>] [<a href=\"https://meituan-longcat.github.io/WBench/long/\">Project</a>]" }

@@ -84,18 +84,11 @@
 
     <section id="interests" class="section">
       <h2 class="section__title">Research Interests</h2>
-      <div class="interests">
+      <ul class="exp interests">
         {% for group in site.data.profile.interests %}
-        <div class="interest{% if group.current %} interest--current{% endif %}">
-          <div class="interest__head">
-            <h3>{{ group.title }}</h3>
-            {% if group.current %}<span class="interest__flag">Current focus</span>{% else %}<span class="interest__flag interest__flag--past">Previously</span>{% endif %}
-          </div>
-          <p>{{ group.desc }}</p>
-          <ul class="chips">{% for tag in group.tags %}<li class="chip">{{ tag }}</li>{% endfor %}</ul>
-        </div>
+        <li><span class="exp__main"><strong>{{ group.title }}</strong>: {{ group.desc }}</span></li>
         {% endfor %}
-      </div>
+      </ul>
     </section>
 
     <section id="news" class="section">
