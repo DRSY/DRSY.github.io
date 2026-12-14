@@ -1,0 +1,189 @@
+# Publication list rendered by _layouts/home.html.
+# Fields:
+#   title, authors (use "Siyu Ren" for auto highlight; append * for co-first),
+#   venue (short badge text), venue_full (optional longer text), year,
+#   type: conf | journal | preprint, first_author: true if first author, new: true for a "New" tag,
+#   links: list of {name, url}; name is one of arXiv, Paper, PDF, Code, Project, Data.
+# Keep entries sorted by year (newest first); the page groups them by year.
+
+- title: "WBench-Long: Benchmarking Interactive World Models from Minute to Hour"
+  authors: "Kaining Ying, Hengrui Hu, Siyu Ren, Fengjiao Chen, Xuezhi Cao, Henghui Ding"
+  venue: "arXiv"
+  venue_full: "arXiv preprint, 2026"
+  year: 2026
+  type: preprint
+  new: true
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2612.05396" }
+    - { name: Project, url: "https://meituan-longcat.github.io/WBench/long/" }
+    - { name: Code, url: "https://github.com/meituan-longcat/WBench" }
+    - { name: Data, url: "https://huggingface.co/datasets/meituan-longcat/WBench-Long" }
+
+- title: "ACWM-RM: A Reference-Free Reward Model from Complementary Mismatch Preferences"
+  authors: "Shibo Hong, Siyu Ren, FengJiao Chen, Zhongyuan Peng, Wei Shi, Yixin Cao"
+  venue: "arXiv"
+  venue_full: "arXiv preprint, 2026"
+  year: 2026
+  type: preprint
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2610.32222" }
+
+- title: "ProWorld: Multi-View World Model with Proprioceptive Feedback for Closed-Loop Policy Evaluation"
+  authors: "Zijun Wang, Tianyi Yan, Haokun Lin, Panwen Hu, Bohang He, Siyu Ren, Xiaoyu Guo, Weijia Liufu, Shuoshuo Xue, Fengjiao Chen, Zipeng Ye, Xuezhi Cao, Zutao Jiang, Hanhui Li, Xiaodan Liang"
+  venue: "arXiv"
+  venue_full: "arXiv preprint, 2026"
+  year: 2026
+  type: preprint
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2610.15294" }
+
+- title: "WBench: A Comprehensive Multi-turn Benchmark for Interactive Video World Model Evaluation"
+  authors: "Kaining Ying, Hengrui Hu, Siyu Ren, Jiamu Li, Fengjiao Chen, Ziwen Wang, Xuezhi Cao, Xunliang Cai, Henghui Ding"
+  venue: "arXiv"
+  venue_full: "arXiv preprint, 2026"
+  year: 2026
+  type: preprint
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2605.25874" }
+    - { name: Code, url: "https://github.com/meituan-longcat/WBench" }
+
+- title: "A Controlled Study on Long Context Extension and Generalization in LLMs"
+  authors: "Yi Lu, Jing Nathan Yan, Songlin Yang, Justin T Chiu, Siyu Ren, Fei Yuan, Wenting Zhao, Zhiyong Wu, Alexander M Rush"
+  venue: "COLM 2025"
+  venue_full: "Conference on Language Modeling (COLM), 2025"
+  year: 2025
+  type: conf
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2409.12181" }
+
+- title: "Symbol-LLM: Towards Foundational Symbol-centric Interface For Large Language Models"
+  authors: "Fangzhi Xu, Zhiyong Wu, Qiushi Sun, Siyu Ren, Fei Yuan, Shuai Yuan, Qika Lin, Yu Qiao, Jun Liu"
+  venue: "ACL 2024"
+  venue_full: "Annual Meeting of the Association for Computational Linguistics (ACL), 2024"
+  year: 2024
+  type: conf
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2311.09278" }
+    - { name: Code, url: "https://github.com/xufangzhi/Symbol-LLM" }
+
+- title: "EMO: Earth Mover Distance Optimization for Auto-regressive Language Modeling"
+  authors: "Siyu Ren, Zhiyong Wu, Kenny Q. Zhu"
+  venue: "ICLR 2024"
+  venue_full: "International Conference on Learning Representations (ICLR), 2024"
+  year: 2024
+  type: conf
+  first_author: true
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2310.04691" }
+    - { name: Code, url: "https://github.com/DRSY/EMO" }
+
+- title: "Low-Rank Prune-And-Factorize for Language Model Compression"
+  authors: "Siyu Ren, Kenny Q. Zhu"
+  venue: "COLING 2024"
+  venue_full: "Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING), 2024"
+  year: 2024
+  type: conf
+  first_author: true
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2306.14152" }
+
+- title: "On the Efficacy of Eviction Policy for Key-Value Constrained Generative Language Model Inference"
+  authors: "Siyu Ren, Kenny Q. Zhu"
+  venue: "arXiv"
+  venue_full: "arXiv preprint, 2024"
+  year: 2024
+  type: preprint
+  first_author: true
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2402.06262" }
+    - { name: Code, url: "https://github.com/DRSY/EasyKV" }
+
+- title: "Context Compression for Auto-regressive Transformers with Sentinel Tokens"
+  authors: "Siyu Ren, Qi Jia, Kenny Q. Zhu"
+  venue: "EMNLP 2023"
+  venue_full: "Conference on Empirical Methods in Natural Language Processing (EMNLP), 2023"
+  year: 2023
+  type: conf
+  first_author: true
+  links:
+    - { name: Code, url: "https://github.com/DRSY/KV_Compression" }
+
+- title: "Zero-shot Faithfulness Evaluation for Text Summarization with Foundation Language Model"
+  authors: "Qi Jia, Siyu Ren, Yizhu Liu, Kenny Q. Zhu"
+  venue: "EMNLP 2023"
+  venue_full: "Conference on Empirical Methods in Natural Language Processing (EMNLP), 2023"
+  year: 2023
+  type: conf
+  links: []
+
+- title: "Combating Short Circuit Behavior in Natural Language Reasoning: Crossover and Mutation Operations for Enhanced Robustness"
+  authors: "Shanshan Huang, Siyu Ren, Kenny Q. Zhu"
+  venue: "ECAI 2023"
+  venue_full: "European Conference on Artificial Intelligence (ECAI), 2023"
+  year: 2023
+  type: conf
+  links:
+    - { name: PDF, url: "https://www.cs.sjtu.edu.cn/~kzhu//papers/ecai23-ss.pdf" }
+
+- title: "Pruning Pre-trained Language Models with Principled Importance and Self-regularization"
+  authors: "Siyu Ren, Kenny Q. Zhu"
+  venue: "ACL 2023 Findings"
+  venue_full: "Findings of the Association for Computational Linguistics (ACL), 2023"
+  year: 2023
+  type: conf
+  first_author: true
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2305.12394" }
+    - { name: Code, url: "https://github.com/DRSY/PINS" }
+
+- title: "Taxonomy of Abstractive Dialogue Summarization: Scenarios, Approaches and Future Directions"
+  authors: "Qi Jia, Siyu Ren, Yizhu Liu, Kenny Q. Zhu"
+  venue: "ACM CSUR"
+  venue_full: "ACM Computing Surveys"
+  year: 2023
+  type: journal
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2210.09894" }
+
+- title: "Specializing Pre-trained Language Models for Better Relational Reasoning via Network Pruning"
+  authors: "Siyu Ren, Kenny Q. Zhu"
+  venue: "NAACL 2022 Findings"
+  venue_full: "Findings of the North American Chapter of the ACL (NAACL-HLT), 2022"
+  year: 2022
+  type: conf
+  first_author: true
+  links:
+    - { name: Paper, url: "https://aclanthology.org/2022.findings-naacl.169/" }
+    - { name: Code, url: "https://github.com/DRSY/LAMP" }
+
+- title: "Leaner and Faster: Two-Stage Model Compression for Lightweight Text-Image Retrieval"
+  authors: "Siyu Ren, Kenny Q. Zhu"
+  venue: "NAACL 2022"
+  venue_full: "North American Chapter of the ACL (NAACL-HLT), 2022"
+  year: 2022
+  type: conf
+  first_author: true
+  links:
+    - { name: Paper, url: "https://aclanthology.org/2022.naacl-main.300/" }
+    - { name: Code, url: "https://github.com/DRSY/MoTIS" }
+
+- title: "Knowledge-driven Distractor Generation for Cloze-style Multiple Choice Questions"
+  authors: "Siyu Ren, Kenny Q. Zhu"
+  venue: "AAAI 2021"
+  venue_full: "AAAI Conference on Artificial Intelligence, 2021"
+  year: 2021
+  type: conf
+  first_author: true
+  links:
+    - { name: Paper, url: "https://ojs.aaai.org/index.php/AAAI/article/view/16559" }
+    - { name: Code, url: "https://github.com/DRSY/DGen" }
+
+- title: "Multi-turn Response Selection using Dialogue Dependency Relations"
+  authors: "Qi Jia, Yizhu Liu, Siyu Ren, Kenny Q. Zhu"
+  venue: "EMNLP 2020"
+  venue_full: "Conference on Empirical Methods in Natural Language Processing (EMNLP), 2020"
+  year: 2020
+  type: conf
+  links:
+    - { name: Paper, url: "https://aclanthology.org/2020.emnlp-main.150/" }
+    - { name: Code, url: "https://github.com/JiaQiSJTU/ResponseSelection" }

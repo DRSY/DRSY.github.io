@@ -1,0 +1,35 @@
+# Profile data rendered by _layouts/home.html.
+
+name: "Siyu Ren"
+name_cn: "任思宇"
+role: "Researcher, Meituan"
+location: "Shanghai, China"
+avatar: "/images/visa_photo.jpg"
+email: "roy0702@sjtu.edu.cn"
+
+links:
+  - { name: Email, url: "mailto:roy0702@sjtu.edu.cn" }
+  - { name: Google Scholar, url: "https://scholar.google.com/citations?user=jkJDyrkAAAAJ&hl=en" }
+  - { name: GitHub, url: "https://github.com/DRSY" }
+  - { name: CV, url: "/files/cv.pdf" }
+
+interests:
+  - Efficient Language Models
+  - Model Compression
+  - Knowledge Distillation
+  - Pruning
+  - Inference Acceleration
+
+news:
+  - { date: "2026.12", text: "<b>WBench-Long</b> is released: benchmarking interactive world models from minute to hour. [<a href=\"https://arxiv.org/abs/2612.05396\">arXiv</a>] [<a href=\"https://meituan-longcat.github.io/WBench/long/\">Project</a>]" }
+  - { date: "2026.10", text: "<b>ProWorld</b> and <b>ACWM-RM</b> are available on arXiv." }
+  - { date: "2026.05", text: "<b>WBench</b>, a multi-turn benchmark for interactive video world models, is released. [<a href=\"https://github.com/meituan-longcat/WBench\">Code</a>]" }
+  - { date: "2025", text: "Our controlled study on long context extension is accepted to <b>COLM 2025</b>." }
+
+service:
+  - { role: "Conference Reviewer", items: "ICLR, COLM, ACL, NAACL, EMNLP, AAAI" }
+
+awards:
+  - { year: "2021-2022", text: "GuangHua Scholarship" }
+  - { year: "2017-2018", text: "Undergraduate Excellent Student Second-Class Scholarship" }
+  - { year: "2016-2017", text: "Undergraduate Excellent Student Second-Class Scholarship" }

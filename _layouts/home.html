@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.data.profile.name }} ({{ site.data.profile.name_cn }})</title>
+  <meta name="description" content="{{ site.data.profile.name }}, {{ site.data.profile.role }}. Research on efficient language models, world models and multimodal evaluation.">
+  <meta name="author" content="{{ site.data.profile.name }}">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="{{ site.data.profile.name }} ({{ site.data.profile.name_cn }})">
+  <meta property="og:url" content="{{ site.url }}/">
+  <meta property="og:image" content="{{ site.url }}{{ site.data.profile.avatar }}">
+  <link rel="canonical" href="{{ site.url }}/">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-180x180.png">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/home.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <defs>
+      <symbol id="i-email" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="i-google-scholar" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+      <symbol id="i-cv" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+      <symbol id="i-pdf" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+      <symbol id="i-paper" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+      <symbol id="i-arxiv" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+      <symbol id="i-project" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+      <symbol id="i-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-work" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#about">{{ site.data.profile.name }}</a>
+      <nav class="nav__links">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#service">Service</a>
+        <a href="/files/cv.pdf">CV</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <svg class="icon icon--sun"><use href="#i-sun"/></svg>
+          <svg class="icon icon--moon"><use href="#i-moon"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="hero">
+      <div class="hero__text">
+        <h1 class="hero__name">{{ site.data.profile.name }} <span class="hero__cn">{{ site.data.profile.name_cn }}</span></h1>
+        <p class="hero__meta">
+          <span><svg class="icon"><use href="#i-work"/></svg>{{ site.data.profile.role }}</span>
+          <span><svg class="icon"><use href="#i-pin"/></svg>{{ site.data.profile.location }}</span>
+        </p>
+        <div class="hero__bio">{{ content }}</div>
+        <div class="hero__links">
+          {% for link in site.data.profile.links %}
+          {% assign slug = link.name | downcase | replace: " ", "-" %}
+          <a class="btn" href="{{ link.url }}"{% unless link.url contains "mailto:" or link.url contains "/files/" %} target="_blank" rel="noopener"{% endunless %}>
+            <svg class="icon"><use href="#i-{{ slug }}"/></svg>{{ link.name }}
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="hero__photo">
+        <img src="{{ site.data.profile.avatar }}" alt="Portrait of {{ site.data.profile.name }}" width="827" height="1063">
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section__title">Research Interests</h2>
+      <ul class="chips">
+        {% for item in site.data.profile.interests %}<li class="chip">{{ item }}</li>{% endfor %}
+      </ul>
+    </section>
+
+    <section id="news" class="section">
+      <h2 class="section__title">News</h2>
+      <ul class="news">
+        {% for item in site.data.profile.news %}
+        <li class="news__item"><span class="news__date">{{ item.date }}</span><span class="news__text">{{ item.text }}</span></li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section id="publications" class="section">
+      <div class="section__head">
+        <h2 class="section__title">Publications</h2>
+        <div class="filter" role="tablist" aria-label="Filter publications">
+          <button type="button" class="filter__btn is-active" data-filter="all">All <span class="filter__count" data-count="all"></span></button>
+          <button type="button" class="filter__btn" data-filter="first">First Author <span class="filter__count" data-count="first"></span></button>
+        </div>
+      </div>
+      <p class="section__note">Full list on <a href="https://scholar.google.com/citations?user=jkJDyrkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+
+      {% assign prev_year = "" %}
+      {% for pub in site.data.publications %}
+      {% assign year = pub.year | append: "" %}
+      {% if year != prev_year %}
+      {% unless forloop.first %}</ol></div>{% endunless %}
+      <div class="year-group">
+        <h3 class="year">{{ year }}</h3>
+        <ol class="pubs">
+      {% assign prev_year = year %}
+      {% endif %}
+          <li class="pub{% if pub.first_author %} pub--first{% endif %}">
+            <div class="pub__badge pub__badge--{{ pub.type }}" title="{{ pub.venue_full }}">{{ pub.venue }}</div>
+            <div class="pub__body">
+              <div class="pub__title">
+                {% if pub.links.size > 0 %}<a href="{{ pub.links[0].url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
+                {% if pub.new %}<span class="tag-new">New</span>{% endif %}
+              </div>
+              <div class="pub__authors">{{ pub.authors | replace: "Siyu Ren", "<span class='me'>Siyu Ren</span>" }}</div>
+              <div class="pub__venue">{{ pub.venue_full }}</div>
+              {% if pub.links.size > 0 %}
+              <div class="pub__links">
+                {% for link in pub.links %}
+                {% assign slug = link.name | downcase %}
+                <a class="pill" href="{{ link.url }}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-{{ slug }}"/></svg>{{ link.name }}</a>
+                {% endfor %}
+              </div>
+              {% endif %}
+            </div>
+          </li>
+      {% if forloop.last %}</ol></div>{% endif %}
+      {% endfor %}
+    </section>
+
+    <div class="two-col">
+      <section id="service" class="section">
+        <h2 class="section__title">Service</h2>
+        <ul class="plain">
+          {% for s in site.data.profile.service %}
+          <li><b>{{ s.role }}:</b> {{ s.items }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <section id="awards" class="section">
+        <h2 class="section__title">Awards</h2>
+        <ul class="plain awards">
+          {% for a in site.data.profile.awards %}
+          <li><span class="awards__year">{{ a.year }}</span>{{ a.text }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; {{ site.time | date: "%Y" }} {{ site.data.profile.name }}. Last updated {{ site.time | date: "%b %Y" }}.</p>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      document.getElementById("theme-toggle").addEventListener("click", function () {
+        var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        localStorage.setItem("theme", next);
+      });
+
+      var pubs = document.querySelectorAll(".pub");
+      var groups = document.querySelectorAll(".year-group");
+      document.querySelector('[data-count="all"]').textContent = pubs.length;
+      document.querySelector('[data-count="first"]').textContent = document.querySelectorAll(".pub--first").length;
+
+      document.querySelectorAll(".filter__btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var mode = btn.getAttribute("data-filter");
+          document.querySelectorAll(".filter__btn").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+          pubs.forEach(function (p) { p.hidden = mode === "first" && !p.classList.contains("pub--first"); });
+          groups.forEach(function (g) { g.hidden = !g.querySelector(".pub:not([hidden])"); });
+        });
+      });
+
+      var links = document.querySelectorAll('.nav__links a[href^="#"]');
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          links.forEach(function (a) { a.classList.toggle("is-current", a.getAttribute("href") === "#" + entry.target.id); });
+        });
+      }, { rootMargin: "-40% 0px -55% 0px" });
+      document.querySelectorAll("main section[id]").forEach(function (s) { observer.observe(s); });
+    })();
+  </script>
+</body>
+</html>
