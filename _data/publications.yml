@@ -23,6 +23,19 @@
     - { name: Code, url: "https://github.com/meituan-longcat/WBench" }
     - { name: Data, url: "https://huggingface.co/datasets/meituan-longcat/WBench-Long" }
 
+- title: "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models"
+  authors: "Junyuan Xiao, Yawen Shao, Siyu Ren, Xin Zhou, Jingqi Tian, Cheng Chen, Kepan Nan, Chen Zhao, Zhennan Chen, Zhehan Kan, Yanlin Liu, FengJiao Chen, Xuezhi Cao, Wenming Yang, Dingkang Liang"
+  venue: "arXiv 2026"
+  venue_full: "arXiv preprint arXiv:2612.02452"
+  year: 2026
+  type: preprint
+  arxiv: "2612.02452"
+  image: cohereworld.webp
+  new: true
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2612.02452" }
+    - { name: Project, url: "https://archernsy.github.io/CohereWorld/" }
+
 - title: "ACWM-RM: A Reference-Free Reward Model from Complementary Mismatch Preferences"
   authors: "Shibo Hong, Siyu Ren, FengJiao Chen, Zhongyuan Peng, Wei Shi, Yixin Cao"
   venue: "arXiv 2026"
