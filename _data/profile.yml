@@ -13,18 +13,28 @@ links:
   - { name: GitHub, url: "https://github.com/DRSY" }
   - { name: CV, url: "/files/cv.pdf" }
 
+# Research interests: each group has a title, a short description and keyword tags.
 interests:
-  - Efficient Language Models
-  - Model Compression
-  - Knowledge Distillation
-  - Pruning
-  - Inference Acceleration
+  - title: "World Models"
+    current: true
+    desc: "Training, post-training and evaluation of general and embodied world models."
+    tags: [General World Models, Embodied World Models, Training, Post-training, Evaluation]
+  - title: "Efficient Language Models"
+    desc: "Making language models smaller and faster at inference time."
+    tags: [Model Compression, Knowledge Distillation, Pruning, Inference Acceleration]
 
 news:
   - { date: "2026.12", text: "<b>WBench-Long</b> is released: benchmarking interactive world models from minute to hour. [<a href=\"https://arxiv.org/abs/2612.05396\">arXiv</a>] [<a href=\"https://meituan-longcat.github.io/WBench/long/\">Project</a>]" }
   - { date: "2026.10", text: "<b>ProWorld</b> and <b>ACWM-RM</b> are available on arXiv." }
   - { date: "2026.05", text: "<b>WBench</b>, a multi-turn benchmark for interactive video world models, is released. [<a href=\"https://github.com/meituan-longcat/WBench\">Code</a>]" }
   - { date: "2025", text: "Our controlled study on long context extension is accepted to <b>COLM 2025</b>." }
+
+experience:
+  - { org: "Meituan", role: "Researcher, large language models and multimodal models", date: "2024 – Present" }
+
+education:
+  - { org: "Shanghai Jiao Tong University", role: "Ph.D. in Computer Science, advised by Prof. Kenny Q. Zhu", date: "Sep 2019 – 2024" }
+  - { org: "Tongji University", role: "Bachelor in Computer Science", date: "Sep 2015 – Jun 2019" }
 
 service:
   - { role: "Conference Reviewer", items: "ICLR, COLM, ACL, NAACL, EMNLP, AAAI" }

@@ -49,7 +49,7 @@
         <a href="#about">About</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
-        <a href="#service">Service</a>
+        <a href="#experience">Experience</a>
         <a href="/files/cv.pdf">CV</a>
         <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">
           <svg class="icon icon--sun"><use href="#i-sun"/></svg>
@@ -82,11 +82,20 @@
       </div>
     </section>
 
-    <section class="section">
+    <section id="interests" class="section">
       <h2 class="section__title">Research Interests</h2>
-      <ul class="chips">
-        {% for item in site.data.profile.interests %}<li class="chip">{{ item }}</li>{% endfor %}
-      </ul>
+      <div class="interests">
+        {% for group in site.data.profile.interests %}
+        <div class="interest{% if group.current %} interest--current{% endif %}">
+          <div class="interest__head">
+            <h3>{{ group.title }}</h3>
+            {% if group.current %}<span class="interest__flag">Current focus</span>{% else %}<span class="interest__flag interest__flag--past">Previously</span>{% endif %}
+          </div>
+          <p>{{ group.desc }}</p>
+          <ul class="chips">{% for tag in group.tags %}<li class="chip">{{ tag }}</li>{% endfor %}</ul>
+        </div>
+        {% endfor %}
+      </div>
     </section>
 
     <section id="news" class="section">
@@ -101,61 +110,90 @@
     <section id="publications" class="section">
       <div class="section__head">
         <h2 class="section__title">Publications</h2>
-        <div class="filter" role="tablist" aria-label="Filter publications">
+        <div class="filter" aria-label="Filter publications">
           <button type="button" class="filter__btn is-active" data-filter="all">All <span class="filter__count" data-count="all"></span></button>
           <button type="button" class="filter__btn" data-filter="first">First Author <span class="filter__count" data-count="first"></span></button>
         </div>
       </div>
-      <p class="section__note">Full list on <a href="https://scholar.google.com/citations?user=jkJDyrkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+      <p class="section__note">Click a figure to enlarge it. Full list on <a href="https://scholar.google.com/citations?user=jkJDyrkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
 
-      {% assign prev_year = "" %}
-      {% for pub in site.data.publications %}
-      {% assign year = pub.year | append: "" %}
-      {% if year != prev_year %}
-      {% unless forloop.first %}</ol></div>{% endunless %}
-      <div class="year-group">
-        <h3 class="year">{{ year }}</h3>
-        <ol class="pubs">
-      {% assign prev_year = year %}
-      {% endif %}
-          <li class="pub{% if pub.first_author %} pub--first{% endif %}">
-            <div class="pub__badge pub__badge--{{ pub.type }}" title="{{ pub.venue_full }}">{{ pub.venue }}</div>
-            <div class="pub__body">
-              <div class="pub__title">
-                {% if pub.links.size > 0 %}<a href="{{ pub.links[0].url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
-                {% if pub.new %}<span class="tag-new">New</span>{% endif %}
-              </div>
-              <div class="pub__authors">{{ pub.authors | replace: "Siyu Ren", "<span class='me'>Siyu Ren</span>" }}</div>
-              <div class="pub__venue">{{ pub.venue_full }}</div>
-              {% if pub.links.size > 0 %}
-              <div class="pub__links">
-                {% for link in pub.links %}
-                {% assign slug = link.name | downcase %}
-                <a class="pill" href="{{ link.url }}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-{{ slug }}"/></svg>{{ link.name }}</a>
-                {% endfor %}
-              </div>
-              {% endif %}
+      <div class="papers">
+        {% for pub in site.data.publications %}
+        {% assign first_name = pub.authors | split: ", " | first | remove: "*" %}
+        {% assign bib_last = first_name | split: " " | last | downcase | remove: "." %}
+        {% assign bib_word = pub.title | split: ":" | first | split: " " | first | downcase | remove: "-" | remove: "," | remove: "." %}
+        <article class="paper{% if pub.first_author %} paper--first{% endif %}">
+          <div class="paper__media">
+            {% if pub.image %}
+            <button type="button" class="figure" data-full="/images/papers/{{ pub.image }}" data-title="{{ pub.title | escape }}" aria-label="Enlarge figure">
+              <img src="/images/papers/{{ pub.image }}" alt="Figure from {{ pub.title | escape }}" loading="lazy">
+              <span class="badge badge--{{ pub.type }}">{{ pub.venue }}</span>
+            </button>
+            {% else %}
+            <div class="figure figure--empty">
+              <span class="figure__placeholder">{{ pub.title | split: ":" | first }}</span>
+              <span class="badge badge--{{ pub.type }}">{{ pub.venue }}</span>
             </div>
-          </li>
-      {% if forloop.last %}</ol></div>{% endif %}
-      {% endfor %}
+            {% endif %}
+          </div>
+          <div class="paper__text">
+            <h3 class="paper__title">
+              {% if pub.links.size > 0 %}<a href="{{ pub.links[0].url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
+              {% if pub.new %}<span class="tag-new">New</span>{% endif %}
+            </h3>
+            <p class="paper__authors">{{ pub.authors | replace: "Siyu Ren", "<strong class='me'>Siyu Ren</strong>" }}</p>
+            <p class="paper__venue">{{ pub.venue_full }}</p>
+            <div class="paper__links">
+              {% for link in pub.links %}<a href="{{ link.url }}" target="_blank" rel="noopener">[{{ link.name }}]</a>{% endfor %}
+              <button type="button" class="bib-btn">[BibTeX]</button>
+            </div>
+<template class="bib-source">{% if pub.type == "conf" %}@inproceedings{% elsif pub.type == "journal" %}@article{% else %}@article{% endif %}{ {{- bib_last }}{{ pub.year }}{{ bib_word }},
+  title = { {{- pub.title -}} },
+  author = { {{- pub.authors | remove: "*" | replace: ", ", " and " -}} },
+{% if pub.type == "conf" %}  booktitle = { {{- pub.venue_full -}} },
+{% else %}  journal = { {{- pub.venue_full -}} },
+{% endif %}  year = { {{- pub.year -}} }{% if pub.arxiv %},
+  url = {https://arxiv.org/abs/{{ pub.arxiv }}}{% endif %}
+}</template>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2 class="section__title">Experience</h2>
+      <ul class="exp">
+        {% for e in site.data.profile.experience %}
+        <li><span class="exp__main"><strong>{{ e.org }}</strong> · {{ e.role }}</span><span class="exp__date">{{ e.date }}</span></li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section id="education" class="section">
+      <h2 class="section__title">Education</h2>
+      <ul class="exp">
+        {% for e in site.data.profile.education %}
+        <li><span class="exp__main"><strong>{{ e.org }}</strong> · {{ e.role }}</span><span class="exp__date">{{ e.date }}</span></li>
+        {% endfor %}
+      </ul>
     </section>
 
     <div class="two-col">
       <section id="service" class="section">
         <h2 class="section__title">Service</h2>
-        <ul class="plain">
+        <ul class="exp">
           {% for s in site.data.profile.service %}
-          <li><b>{{ s.role }}:</b> {{ s.items }}</li>
+          <li><span class="exp__main"><strong>{{ s.role }}</strong> · {{ s.items }}</span></li>
           {% endfor %}
         </ul>
       </section>
 
       <section id="awards" class="section">
         <h2 class="section__title">Awards</h2>
-        <ul class="plain awards">
+        <ul class="exp">
           {% for a in site.data.profile.awards %}
-          <li><span class="awards__year">{{ a.year }}</span>{{ a.text }}</li>
+          <li><span class="exp__main">{{ a.text }}</span><span class="exp__date">{{ a.year }}</span></li>
           {% endfor %}
         </ul>
       </section>
@@ -163,8 +201,20 @@
   </main>
 
   <footer class="footer">
-    <p>&copy; {{ site.time | date: "%Y" }} {{ site.data.profile.name }}. Last updated {{ site.time | date: "%b %Y" }}.</p>
+    <a href="#about">Back to top ↑</a>
+    <span>&copy; {{ site.time | date: "%Y" }} {{ site.data.profile.name }}. Last updated {{ site.time | date: "%b %Y" }}.</span>
   </footer>
+
+  <dialog id="viewer" class="viewer" aria-labelledby="viewer-title">
+    <header class="viewer__head">
+      <h2 id="viewer-title"></h2>
+      <div class="viewer__actions">
+        <button type="button" class="viewer__copy" id="viewer-copy" hidden>Copy</button>
+        <button type="button" class="viewer__close" id="viewer-close" aria-label="Close">×</button>
+      </div>
+    </header>
+    <div class="viewer__body" id="viewer-body"></div>
+  </dialog>
 
   <script>
     (function () {
@@ -175,17 +225,49 @@
         localStorage.setItem("theme", next);
       });
 
-      var pubs = document.querySelectorAll(".pub");
-      var groups = document.querySelectorAll(".year-group");
-      document.querySelector('[data-count="all"]').textContent = pubs.length;
-      document.querySelector('[data-count="first"]').textContent = document.querySelectorAll(".pub--first").length;
-
+      var papers = document.querySelectorAll(".paper");
+      document.querySelector('[data-count="all"]').textContent = papers.length;
+      document.querySelector('[data-count="first"]').textContent = document.querySelectorAll(".paper--first").length;
       document.querySelectorAll(".filter__btn").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var mode = btn.getAttribute("data-filter");
           document.querySelectorAll(".filter__btn").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
-          pubs.forEach(function (p) { p.hidden = mode === "first" && !p.classList.contains("pub--first"); });
-          groups.forEach(function (g) { g.hidden = !g.querySelector(".pub:not([hidden])"); });
+          papers.forEach(function (p) { p.hidden = mode === "first" && !p.classList.contains("paper--first"); });
+        });
+      });
+
+      var viewer = document.getElementById("viewer");
+      var body = document.getElementById("viewer-body");
+      var title = document.getElementById("viewer-title");
+      var copy = document.getElementById("viewer-copy");
+      function open(heading, node, copyText) {
+        title.textContent = heading;
+        body.replaceChildren(node);
+        copy.hidden = !copyText;
+        copy.textContent = "Copy";
+        copy.onclick = function () {
+          navigator.clipboard.writeText(copyText).then(function () { copy.textContent = "Copied"; });
+        };
+        viewer.showModal();
+      }
+      document.getElementById("viewer-close").addEventListener("click", function () { viewer.close(); });
+      viewer.addEventListener("click", function (e) { if (e.target === viewer) viewer.close(); });
+
+      document.querySelectorAll(".figure[data-full]").forEach(function (fig) {
+        fig.addEventListener("click", function () {
+          var img = document.createElement("img");
+          img.src = fig.getAttribute("data-full");
+          img.alt = fig.querySelector("img").alt;
+          open(fig.getAttribute("data-title"), img);
+        });
+      });
+      document.querySelectorAll(".bib-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var text = btn.closest(".paper__text").querySelector(".bib-source").innerHTML.trim()
+            .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+          var pre = document.createElement("pre");
+          pre.textContent = text;
+          open("BibTeX", pre, text);
         });
       });
 

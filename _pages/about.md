@@ -7,6 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-I am currently engaged in R&D on large language models and multimodal models at [Meituan](https://www.meituan.com/). I earned my Ph.D. degree from [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/) in 2024, advised by [Prof. Kenny Q. Zhu](https://www.cs.sjtu.edu.cn/~kzhu/).
+I am a researcher at [Meituan](https://www.meituan.com/), working on large language models and multimodal models. My current research focuses on the **training, post-training and evaluation of general and embodied world models**. I received my Ph.D. degree from [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/) in 2024, advised by [Prof. Kenny Q. Zhu](https://www.cs.sjtu.edu.cn/~kzhu/). Before that, I worked on efficient language models, including model compression and inference acceleration.
 
-<!-- Edit publications in _data/publications.yml and profile/news/awards in _data/profile.yml. -->
+<!-- Edit publications in _data/publications.yml and profile, news, experience and awards in _data/profile.yml. -->
