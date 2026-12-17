@@ -8,6 +8,40 @@
 #   first_author: true marks first-author papers for the filter; new: true shows a "New" tag
 #   links: list of {name, url}; the first link is used as the title link.
 
+- title: "ACWM-RM: A Reference-Free Reward Model from Complementary Mismatch Preferences"
+  authors: "Shibo Hong, Siyu Ren, FengJiao Chen, Zhongyuan Peng, Wei Shi, Yixin Cao"
+  venue: "ICLR 2027"
+  venue_full: "International Conference on Learning Representations (ICLR), 2027"
+  year: 2027
+  type: conf
+  arxiv: "2610.32222"
+  image: acwm-rm.webp
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2610.32222" }
+
+- title: "ProWorld: Multi-View World Model with Proprioceptive Feedback for Closed-Loop Policy Evaluation"
+  authors: "Zijun Wang, Tianyi Yan, Haokun Lin, Panwen Hu, Bohang He, Siyu Ren, Xiaoyu Guo, Weijia Liufu, Shuoshuo Xue, Fengjiao Chen, Zipeng Ye, Xuezhi Cao, Zutao Jiang, Hanhui Li, Xiaodan Liang"
+  venue: "ICLR 2027"
+  venue_full: "International Conference on Learning Representations (ICLR), 2027"
+  year: 2027
+  type: conf
+  arxiv: "2610.15294"
+  image: proworld.webp
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2610.15294" }
+
+- title: "WBench: A Comprehensive Multi-turn Benchmark for Interactive Video World Model Evaluation"
+  authors: "Kaining Ying, Hengrui Hu, Siyu Ren, Jiamu Li, Fengjiao Chen, Ziwen Wang, Xuezhi Cao, Xunliang Cai, Henghui Ding"
+  venue: "ICLR 2027"
+  venue_full: "International Conference on Learning Representations (ICLR), 2027"
+  year: 2027
+  type: conf
+  arxiv: "2605.25874"
+  image: wbench.webp
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2605.25874" }
+    - { name: Code, url: "https://github.com/meituan-longcat/WBench" }
+
 - title: "WBench-Long: Benchmarking Interactive World Models from Minute to Hour"
   authors: "Kaining Ying, Hengrui Hu, Siyu Ren, Fengjiao Chen, Xuezhi Cao, Henghui Ding"
   venue: "arXiv 2026"
@@ -35,40 +69,6 @@
   links:
     - { name: arXiv, url: "https://arxiv.org/abs/2612.02452" }
     - { name: Project, url: "https://archernsy.github.io/CohereWorld/" }
-
-- title: "ACWM-RM: A Reference-Free Reward Model from Complementary Mismatch Preferences"
-  authors: "Shibo Hong, Siyu Ren, FengJiao Chen, Zhongyuan Peng, Wei Shi, Yixin Cao"
-  venue: "arXiv 2026"
-  venue_full: "arXiv preprint arXiv:2610.32222"
-  year: 2026
-  type: preprint
-  arxiv: "2610.32222"
-  image: acwm-rm.webp
-  links:
-    - { name: arXiv, url: "https://arxiv.org/abs/2610.32222" }
-
-- title: "ProWorld: Multi-View World Model with Proprioceptive Feedback for Closed-Loop Policy Evaluation"
-  authors: "Zijun Wang, Tianyi Yan, Haokun Lin, Panwen Hu, Bohang He, Siyu Ren, Xiaoyu Guo, Weijia Liufu, Shuoshuo Xue, Fengjiao Chen, Zipeng Ye, Xuezhi Cao, Zutao Jiang, Hanhui Li, Xiaodan Liang"
-  venue: "arXiv 2026"
-  venue_full: "arXiv preprint arXiv:2610.15294"
-  year: 2026
-  type: preprint
-  arxiv: "2610.15294"
-  image: proworld.webp
-  links:
-    - { name: arXiv, url: "https://arxiv.org/abs/2610.15294" }
-
-- title: "WBench: A Comprehensive Multi-turn Benchmark for Interactive Video World Model Evaluation"
-  authors: "Kaining Ying, Hengrui Hu, Siyu Ren, Jiamu Li, Fengjiao Chen, Ziwen Wang, Xuezhi Cao, Xunliang Cai, Henghui Ding"
-  venue: "arXiv 2026"
-  venue_full: "arXiv preprint arXiv:2605.25874"
-  year: 2026
-  type: preprint
-  arxiv: "2605.25874"
-  image: wbench.webp
-  links:
-    - { name: arXiv, url: "https://arxiv.org/abs/2605.25874" }
-    - { name: Code, url: "https://github.com/meituan-longcat/WBench" }
 
 - title: "A Controlled Study on Long Context Extension and Generalization in LLMs"
   authors: "Yi Lu, Jing Nathan Yan, Songlin Yang, Justin T Chiu, Siyu Ren, Fei Yuan, Wenting Zhao, Zhiyong Wu, Alexander M Rush"

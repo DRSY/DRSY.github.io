@@ -21,6 +21,7 @@ interests:
     desc: "model compression, knowledge distillation, pruning and inference acceleration (Ph.D. work)."
 
 news:
+  - { date: "2026.12", text: "Three papers accepted to <b>ICLR 2027</b>: <b>WBench</b>, <b>ProWorld</b> and <b>ACWM-RM</b>." }
   - { date: "2026.12", text: "<b>WBench-Long</b> is released: benchmarking interactive world models from minute to hour. [<a href=\"https://arxiv.org/abs/2612.05396\">arXiv</a>] [<a href=\"https://meituan-longcat.github.io/WBench/long/\">Project</a>]" }
   - { date: "2026.12", text: "<b>CohereWorld</b> is released: RL post-training for spatial and long-horizon consistency in interactive world models. [<a href=\"https://arxiv.org/abs/2612.02452\">arXiv</a>] [<a href=\"https://archernsy.github.io/CohereWorld/\">Project</a>]" }
   - { date: "2026.10", text: "<b>ProWorld</b> and <b>ACWM-RM</b> are available on arXiv." }
